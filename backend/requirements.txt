@@ -1,0 +1,8 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+numpy>=1.26.0
+# Optional CV/AI dependencies for real MP4 video processing.
+# If unavailable in your Python environment, CrowdEcho automatically
+# falls back to clearly labeled simulated-data mode.
+opencv-python-headless>=4.9.0
+ultralytics>=8.1.0
